@@ -19,7 +19,9 @@ cc_defaults {
         "-fno-omit-frame-pointer",
         "-Werror",
 	"-fvisibility=hidden",
-	"-DCOMMONAPI_INTERNAL_COMPILATION"
+	"-DCOMMONAPI_INTERNAL_COMPILATION",
+        "-Wno-missing-template-arg-list-after-template-kw",
+        "-Wno-unknown-warning-option"
     ]
 }
 
